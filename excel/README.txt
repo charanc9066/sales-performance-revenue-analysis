@@ -1,0 +1,1 @@
+Open sales_cleaned.csv in Excel and create Pivot Tables for Revenue and Profit by Region and Product.
